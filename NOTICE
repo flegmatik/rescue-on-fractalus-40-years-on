@@ -20,6 +20,12 @@ Licenses
    eyesy.py, analysis/music/pokey_render.py, player/, docs/manual/mkfigure.py
    and tools/), the knowledge base text (docs/kb/), README.md, BUILD.txt and
    this NOTICE.
+   LICENSE holds the standard MIT text. Its scope is only this project's own
+   code and files (the 65C816 / VBXE / Antonia 2 enhancement: assembly
+   sources, build scripts, Makefiles, generators, tools, documentation and the
+   knowledge base text). It does not cover Rescue on Fractalus! itself or any
+   file derived from the original game, and it does not cover the files
+   listed under 2. (CC BY 4.0).
 
 2. Manual, artwork and music: Creative Commons Attribution 4.0 International
    (CC BY 4.0, LICENSE-CC-BY-4.0), (c) 2026 Nolium. Exactly these

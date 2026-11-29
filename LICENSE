@@ -2,13 +2,6 @@ MIT License
 
 Copyright (c) 2026 Nolium
 
-This license covers only this project's own code and files (the 65C816 /
-VBXE / Antonia 2 enhancement: assembly sources, build scripts, Makefiles,
-generators, tools, documentation and the knowledge base text). It does not
-cover Rescue on Fractalus! itself or any file derived from the original game
-(see NOTICE), and it does not cover the files that NOTICE lists as Creative
-Commons Attribution 4.0 (CC BY 4.0): the manual, artwork and music.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
