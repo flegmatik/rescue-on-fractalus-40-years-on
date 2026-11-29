@@ -1,0 +1,19 @@
+# build outputs
+vbxe/build/
+vbxe/*.altstat2
+*.altstat2
+*.altstate2
+*.lst
+*.o
+*.map
+*.pdf
+__pycache__/
+*.pyc
+
+# files of the original game: never commit them
+*.atx
+*.atr
+*.car
+*.cas
+*.xex
+analysis/flying.altstat2

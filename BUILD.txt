@@ -1,0 +1,45 @@
+Rescue on Fractalus! — Forty Years On: building v0.4
+====================================================
+
+This repository holds only this project's own files (see NOTICE). The build
+also needs four files derived from the original game, which are NOT in this
+repository and are not distributed by this project:
+
+  analysis/flying.altstat2     an Altirra save state of the game in flight
+  vbxe/build/side/rfgame.64k   the game's program image
+  vbxe/build/side/rfdisk.bin   the game's RAM disk (part 1)
+  vbxe/build/side/rfdisk2.bin  the game's RAM disk (part 2)
+
+This repository has no tool that makes them from a disk image of the
+original game. Without them "make car" / "make fuji" stop at the first step
+with "FileNotFoundError: ... '../analysis/flying.altstat2'" (nothing is
+built). "make scores" needs no game data.
+
+Tools (tested versions)
+  GNU make 4.3+, a POSIX shell (sh)
+  cc65 (ca65, ld65)        V2.19        65816 assembly (--cpu 65816)
+  Python 3                 3.14         every generator (standard library only)
+  ffmpeg                   n9.0.2       decodes the alien's videos
+  ImageMagick 7 (magick)   7.1.2        quantises the alien frames
+  chromium                 (any recent) only for the manual (tools/mkmanual.sh)
+
+Steps (with the four files above in place)
+  cd vbxe
+  make car       -> build/rfgame.car   (1 MB cart, CAR type 75, AtariMax 1 MB)
+  make fuji      -> build/rffuji.atr   (FujiNet loader disk)
+  make scores    -> build/rfscores.atr (a fresh scores disk)
+
+Expected md5 (the v0.4 release):
+  d46caeb6970998c2c4508e860a0bff28  build/rfgame.car
+  49f877a954d2ff2a912d6f377c4b4796  build/rffuji.atr
+  c285d2da6d5cf2a025a518ac6a52e98a  build/rfscores.atr
+
+The first build takes a few minutes (alien videos, music).
+
+Never run "make clean" or "make -B": vbxe/build/side/ holds the game
+payload, and "make clean" deletes it. Do not pass STATE=... either.
+
+The manual: tools/mkmanual.sh 0.4 --out rf-manual-v0.4.pdf
+
+Running: see README.md "Running" (65C816 at 14 MHz, VBXE, enough memory;
+never change the CPU speed) and "Creating a scores disk".

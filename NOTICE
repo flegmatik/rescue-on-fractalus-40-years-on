@@ -1,0 +1,74 @@
+Rescue on Fractalus! — Forty Years On (65C816 + VBXE enhancement): notice
+========================================================================
+
+Rescue on Fractalus! is (c) 1985 Lucasfilm Games and its successors in
+interest. This project is an unofficial, non-commercial fan enhancement; it is
+not affiliated with or endorsed by the rights holders.
+
+This repository holds only this project's own work: no file of the original
+game. The cartridge cannot be built from it alone (see README.md "Building").
+The files derived from the original game that the build needs (its program
+image and RAM disk and an emulator save state) are not included, are not
+distributed by this project, and are not covered by either license below.
+
+Licenses
+--------
+1. Code: MIT (LICENSE). Everything in this repository that is not listed
+   under 2. or 3. below: the assembly sources, Makefile and linker configs,
+   the Python generators and tools (including the mockup scripts under
+   analysis/cockpit-redesign/ and analysis/credits/, analysis/alien-redesign/
+   eyesy.py, analysis/music/pokey_render.py, player/, docs/manual/mkfigure.py
+   and tools/), the knowledge base text (docs/kb/), README.md, BUILD.txt and
+   this NOTICE.
+
+2. Manual, artwork and music: Creative Commons Attribution 4.0 International
+   (CC BY 4.0, LICENSE-CC-BY-4.0), (c) 2026 Nolium. Exactly these
+   files:
+     Manual
+       docs/manual/forty-years-on.md       the manual text
+       docs/manual/cover.jpg               the cover picture
+       docs/manual/cockpit-numbered.png    the numbered cockpit figure
+     Story texts (shown in the game)
+       analysis/story/intro.txt            the boot intro's briefing text
+       analysis/story/pilot-brief.txt      the pilot brief in the launch bay
+     Artwork
+       analysis/alien-redesign/src/angry_alien_right_strike_loop_faster_320x240.mp4
+       analysis/alien-redesign/src/shocked_alien_blasted_away_faster.mp4
+                                           the alien's source videos (the
+                                           build converts them to the rescue
+                                           scene's alien frames and the Covox
+                                           creature sounds)
+     Music (the MOD files are the music sources; the build converts them)
+       analysis/music/user/new_title_tune_single_pokey.mod
+       analysis/music/user/new_title_tune_stereo_pokey.mod
+       analysis/music/user/volume_new_title_tune_pokey_covox.mod
+       analysis/music/user/briefing/briefing_drums_pokey.mod
+       analysis/music/user/briefing/briefing_drums_covox.mod
+       analysis/music/death/death_single_pokey.mod
+       analysis/music/death/death_stereo_pokey.mod
+   Suggested attribution: "Rescue on Fractalus! — Forty Years On" by
+   Nolium, CC BY 4.0,
+   https://github.com/flegmatik/rescue-on-fractalus-40-years-on
+
+3. Not licensed by this project: docs/screenshots/*.png. They are screenshots
+   of this enhancement of the Lucasfilm game running in an emulator and are
+   included for illustration only. The figure docs/manual/cockpit-numbered.png
+   is made from docs/screenshots/flight.png; the CC BY 4.0 grant above covers
+   only this project's own parts of it.
+
+The licenses above cover only this project's own parts. They do not cover
+Rescue on Fractalus! itself, its name, or any file derived from the original
+game.
+
+Credits
+-------
+- Original game: Rescue on Fractalus! by Lucasfilm Games (1985): David Fox,
+  Loren Carpenter, Charlie Kellner, Peter Langston, Gary Winnick.
+- Speed-up ideas from the Rescue-on-Fractalus-Optimization project by nosty,
+  Solo and ilmenit, re-implemented independently in 65C816 code (no code or
+  tables of theirs copied; details in README.md "Credits").
+- Hardware documentation: VBXE FX, Antonia 2, PokeyMAX and FujiNet manuals;
+  Mapping the Atari; Advanced Programming Techniques for the Atari (not
+  included in this repository).
+- Tools: Altirra, cc65.
+- Design and testing: Nolium; coding: Claude (Anthropic).
